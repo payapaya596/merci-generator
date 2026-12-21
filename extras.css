@@ -1,0 +1,38 @@
+section{height:clamp(345px,calc(100svh - 335px),51vw)}
+.tools{display:grid;grid-template-columns:1fr 1.15fr 1.2fr auto;gap:25px 3%;padding:26px 1%}
+.group,.group:nth-child(even){gap:10px;justify-self:start}
+#typeGroup{grid-column:1;grid-row:1}#patternGroup{grid-column:2;grid-row:1}#bgGroup{grid-column:3/5;grid-row:1}
+.row{height:40px;gap:clamp(9px,1vw,18px)}
+.dot,.mat{width:clamp(30px,2.9vw,42px);height:clamp(30px,2.9vw,42px);border:1px solid #0001}
+#types button,#patterns button{border-radius:10px;background-color:#ecebe6;font-size:26px}
+#types button{width:clamp(38px,3.8vw,56px)}
+#bgs button:last-child{background-size:18px 18px}
+#patterns button{background-size:16px 16px}
+#patterns button:nth-child(3){background-size:auto}
+#sound{right:78px;background:#ffffffc9}
+input{width:12vw}
+@media(max-width:1180px){
+.tools{grid-template-columns:1fr 1fr;gap:22px;padding:24px 2%}
+#bgGroup,#typeGroup,#patternGroup,.group:nth-child(2){grid-column:auto;grid-row:auto}
+#typeGroup{order:-4}#patternGroup{order:-3}#bgGroup{order:-1}.group:first-child{order:-2}
+.group:nth-child(2){grid-column:1}.group:nth-child(3){grid-column:1}
+.actions{grid-column:2;grid-row:3/5;align-self:center}
+input{width:23vw}section{height:43vw;min-height:320px}
+.row{gap:12px}
+}
+@media(max-width:730px){
+#sound{right:60px}section{height:36svh;min-height:225px;max-height:370px}
+.tools{gap:19px 0;padding:19px 6px}
+.row{height:34px;gap:2.1vw}
+#types button,#patterns button,.dot,.mat{width:min(8.2vw,40px);height:min(8.2vw,40px);font-size:21px}
+#patternGroup,#bgGroup,.group:nth-child(2),.actions{grid-column:span 2;grid-row:auto;justify-self:stretch}
+#patternGroup{order:-1}#bgGroup{order:1}.group:nth-child(2){order:0}
+.group:first-child{justify-self:end}
+.group:nth-child(3){grid-column:span 2;order:2;flex-direction:row;align-items:center;justify-self:stretch;justify-content:space-between}
+input{width:48vw}.actions{order:3;margin-top:0}
+#colors,#patterns,#bgs{width:100%;justify-content:space-between}
+#patterns button{width:12vw}
+.group{gap:8px}.group b{font-size:14px}
+}
+#mats button:last-child{box-shadow:none;border-radius:6px;font-weight:700;font-size:12px}
+@media(max-width:730px){#mats,#types{gap:1.75vw}#mats button,#types button{width:7.8vw;height:7.8vw}#mats button:last-child{font-size:10px}}
